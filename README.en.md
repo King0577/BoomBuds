@@ -31,8 +31,7 @@ This edition adapts the Boom Buds fan remake of **Atomic Bomberman** (Interplay 
 Android TV and Google TV. It adds GenTV launcher shortcuts and improves TV remote navigation. The game also
 runs in browsers with WebGL2 and supports gamepads, touch controls, network matches and computer players.
 
-This repository and the v0.0.1 APK are currently for private testing. Public distribution is pending a
-review of the upstream code and game asset permissions. See the [Disclaimer](#disclaimer).
+See the [Disclaimer](#disclaimer) for information about the upstream code and game assets.
 
 ## Features
 
@@ -69,7 +68,7 @@ website updates itself: a game left open offers the new version in its main menu
 
 ## Play on a TV
 
-Testers with repository access can sideload the v0.0.1 Android TV APK from **Releases** or build a test APK from source.
+Download the signed v0.0.1 Android TV APK from **Releases** and sideload it, or build an APK from source.
 A TV remote, Bluetooth gamepads, and a USB or Bluetooth keyboard and mouse are supported. [Android TV build guide](android/README.en.md)
 
 ### Enable the GenTV extension
@@ -318,5 +317,5 @@ rights holders. Both the repository history and the v0.0.1 APK contain those ass
 does not specify an open-source license for the project code. Any public distribution is subject to the
 permissions that apply to the upstream source code and the game assets.
 
-The test build is provided as is. Compatibility and network availability may vary by device, system version
+This release is provided as is. Compatibility and network availability may vary by device, system version
 and network. For questions about attribution or the use of assets, contact the maintainer through this repository.
