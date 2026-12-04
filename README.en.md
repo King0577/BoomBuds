@@ -32,7 +32,7 @@ Android TV and Google TV. It adds GenTV launcher shortcuts and improves TV remot
 runs in browsers with WebGL2 and supports gamepads, touch controls, network matches and computer players.
 
 This repository and the v0.0.1 APK are currently for private testing. Public distribution is pending a
-review of the upstream code and game asset permissions. See [Credits and rights](#credits-and-rights).
+review of the upstream code and game asset permissions. See the [Disclaimer](#disclaimer).
 
 ## Features
 
@@ -300,15 +300,23 @@ they open the game, or from the main menu if it is already open.
   play, computer players, performance)
 - [Roadmap](docs/ROADMAP.md): ideas for what comes next
 
-## Credits and rights
+## Credits
 
 This edition adds Simplified Chinese and GenTV desktop shortcuts and improves TV remote navigation.
 The original project credits Erwin Mayer as producer and director and Claude Opus (Anthropic) as lead programmer. [Original Boom Buds project](https://github.com/boom-buds/boom-buds)
 
-Boom Buds is an independent fan project. Atomic Bomberman and the images, sounds, music and level data
-extracted from it belong to their respective rights holders. Both the repository history and the v0.0.1 APK
-contain those assets. The upstream repository does not specify an open-source license for the project code.
-Public distribution requires checking the permissions for the upstream source and game assets separately.
-
 The menu font is [Lilita One](https://fonts.google.com/specimen/Lilita+One) by Juan Montoreano, under the
 [SIL Open Font License](src/menu/fonts/LICENSE.txt).
+
+## Disclaimer
+
+This independently maintained fan edition is based on the Boom Buds remake. It has no affiliation with
+Hudson Soft, Konami, Interplay or GenTV. Third-party names and marks identify sources or compatibility.
+
+Atomic Bomberman and the images, sounds, music and level data extracted from it belong to their respective
+rights holders. Both the repository history and the v0.0.1 APK contain those assets. The upstream repository
+does not specify an open-source license for the project code. Any public distribution is subject to the
+permissions that apply to the upstream source code and the game assets.
+
+The test build is provided as is. Compatibility and network availability may vary by device, system version
+and network. For questions about attribution or the use of assets, contact the maintainer through this repository.
