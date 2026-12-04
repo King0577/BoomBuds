@@ -27,11 +27,12 @@
 
 ---
 
-Boom Buds is a remake of **Atomic Bomberman** (Interplay / Hudson Soft, 1997) that runs in any modern browser, on
-a computer, a phone or a tablet, and on Android TV. The rounds look, sound and play like the original: same pictures, sprites,
-music, arenas and rules, rebuilt from scratch and compared with
-it screenshot by screenshot. Around them, Boom Buds adds what a party game needs today: friendly menus,
-gamepads and touch controls, online play without a server, and computer players worth beating.
+This edition adapts the Boom Buds fan remake of **Atomic Bomberman** (Interplay / Hudson Soft, 1997) for
+Android TV and Google TV. It adds GenTV launcher shortcuts and improves TV remote navigation. The game also
+runs in browsers with WebGL2 and supports gamepads, touch controls, network matches and computer players.
+
+This repository and the v0.0.1 APK are currently for private testing. Public distribution is pending a
+review of the upstream code and game asset permissions. See [Credits and rights](#credits-and-rights).
 
 ## Features
 
@@ -41,23 +42,18 @@ gamepads and touch controls, online play without a server, and computer players 
 - **The whole couch on one device.** Up to four players on one keyboard (four layouts ready to use, or record
   your own), two on each USB or Bluetooth gamepad (one on each half), the mouse, or on-screen touch controls (two
   players per phone or tablet). Players join by pressing their bomb key or holding a gamepad button.
-- **Network play with zero setup.** Games on your network show up by themselves; friends elsewhere join with a
-  6-character room code or a link. Browsers connect directly to each other (through a relay on networks that
-  block that, such as phones on 4G or guest Wi-Fi), and rollback netcode keeps a LAN
-  game at about one frame of input delay, and internet games at full speed and in sync (tested with up to
-  100 ms each way). The lobby has a chat; the host decides the rules, and the others' wishes show up there as
-  requests the host grants with a click.
+- **Local and remote network play.** Discover rooms on the same network or share a six-character room code
+  or invitation link with friends elsewhere. Devices use WebRTC with rollback. Networks that block direct
+  connections may require a configured TURN relay. Players can chat in the lobby and request rule changes.
 - **The original 1997 computer player**, rebuilt to play as it did (the default), and Boom Buds' own
   computer players with **five skill levels**, from *Rookie* to *Master*. The best ones dodge chain reactions,
   kick and punch bombs at you, and set traps.
-- **Every rule of the original:** 11 arenas with conveyors, arrows, warps and trampolines; kicking, punching
-  and grabbing bombs, trigger and jelly bombs, diseases, the walls closing in at the end of a round, schemes,
+- **Classic rules and arenas.** Play 11 arenas with conveyors, arrows, warps and trampolines. The game includes kicking, punching
+  and grabbing bombs, trigger and jelly bombs, diseases, closing walls, schemes,
   teams and the Gold Bud roulette. The hidden campaign and level editor are there too.
 - **1997 mode** brings back the original menus pixel for pixel, its hidden mouse, its waits between
   rounds and the Hockey Rink's slippery ice (fast-forward stays), for one visit. Use *1997 mode* on the main screen or add `?1997`
   in the address (handy to share). Options can keep any of those habits for good.
-- **Fast:** a WebGL2 8-bit renderer and a fixed 60 Hz simulation. Ten top-level computer players run at the
-  display's full refresh rate on a tenth of one CPU core.
 
 ## Ways to play
 
@@ -73,7 +69,7 @@ website updates itself: a game left open offers the new version in its main menu
 
 ## Play on a TV
 
-Download the Android TV APK from this repository's **Releases** and install it on your TV, or build it from source.
+Testers with repository access can sideload the v0.0.1 Android TV APK from **Releases** or build a test APK from source.
 A TV remote, Bluetooth gamepads, and a USB or Bluetooth keyboard and mouse are supported. [Android TV build guide](android/README.en.md)
 
 ### Enable the GenTV extension
@@ -201,13 +197,13 @@ Every device brings its own players (keyboards, gamepads, touch). The host adds 
 arena and the rules, and starts the match.
 
 <details>
-<summary><b>How does it connect without a server?</b></summary>
+<summary><b>How does network play connect?</b></summary>
 <br>
 
-Devices meet through free public MQTT brokers, several at once so that one being down does not matter. The
-handshake is encrypted with a key derived from the room code. After that the browsers talk directly over WebRTC
+Devices meet through public MQTT brokers or a local server. When Web Crypto is available with a public
+broker, the handshake uses a key derived from the room code. The browsers then connect over WebRTC
 data channels: inputs travel unordered and unacknowledged, with redundancy, and every device runs the same
-deterministic simulation with rollback. Nobody runs a server or opens a port. Games on your network are found
+deterministic simulation with rollback. Games on your network are found
 through the public address your router shares, which each browser learns from a public STUN server.
 
 Some networks block direct connections between browsers: a phone on 4G behind its carrier's shared address,
@@ -304,14 +300,15 @@ they open the game, or from the main menu if it is already open.
   play, computer players, performance)
 - [Roadmap](docs/ROADMAP.md): ideas for what comes next
 
-## Credits
+## Credits and rights
 
 This edition adds Simplified Chinese and GenTV desktop shortcuts and improves TV remote navigation.
 The original project credits Erwin Mayer as producer and director and Claude Opus (Anthropic) as lead programmer. [Original Boom Buds project](https://github.com/boom-buds/boom-buds)
 
-Boom Buds is a fan project. It is not affiliated with or endorsed by Hudson Soft, Konami or Interplay. Atomic
-Bomberman and its pictures, sounds and music belong to their owners. Boom Buds is intended for people who own a
-copy of the original game, so that they can keep playing it on today's computers, phones and TVs.
+Boom Buds is an independent fan project. Atomic Bomberman and the images, sounds, music and level data
+extracted from it belong to their respective rights holders. Both the repository history and the v0.0.1 APK
+contain those assets. The upstream repository does not specify an open-source license for the project code.
+Public distribution requires checking the permissions for the upstream source and game assets separately.
 
 The menu font is [Lilita One](https://fonts.google.com/specimen/Lilita+One) by Juan Montoreano, under the
 [SIL Open Font License](src/menu/fonts/LICENSE.txt).

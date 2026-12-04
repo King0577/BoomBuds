@@ -8,7 +8,9 @@
 
 <p align="center"><a href="#在电视上游玩">电视安装</a> · <a href="#在-gentv-中启用">GenTV 桌面入口</a> · <a href="README.en.md">English</a></p>
 
-Boom Buds 是一款面向客厅大屏的炸弹人派对游戏。用遥控器或手柄就能和朋友同屏对战，也可添加电脑玩家、在局域网找房，或用房间码邀请远程好友。同一局最多支持十人。GenTV 桌面可直接打开「本地游戏」和「联机游戏」，普通 Android TV 桌面也能启动游戏。
+本项目在 Boom Buds 同人重制版的基础上适配客厅大屏。使用电视遥控器或手柄即可游玩，可以添加电脑玩家、在同一网络查找房间，或用房间码邀请远程好友。每局最多 10 名玩家，真人和电脑玩家均计入。GenTV 桌面可直接打开「本地游戏」和「联机游戏」，也可以从 Android TV 或 Google TV 的应用列表启动。
+
+仓库和 v0.0.1 安装包目前用于私有测试。源码和原版游戏素材的公开分发许可有待核实。详见[项目来源与署名](#项目来源与署名)。
 
 ![GenTV 电视桌面上的 Boom Buds 本地游戏与联机游戏封面](docs/screenshots/gentv-desktop.jpg)
 
@@ -33,7 +35,7 @@ Boom Buds 是一款面向客厅大屏的炸弹人派对游戏。用遥控器或�
 
 ### 在电视上游玩
 
-从本仓库的 **Releases** 下载 Android TV APK 并安装到电视。也可从源码自行构建 APK。 [Android TV 构建说明](android/README.md)
+有本仓库访问权限的测试者可从 **Releases** 下载 v0.0.1 APK 并侧载到电视。也可从源码自行构建测试包。 [Android TV 构建说明](android/README.md)
 
 ### 在 GenTV 中启用
 
@@ -140,4 +142,6 @@ Android TV 构建会复用同一份网页产物。仓库的 **Settings → Pages
 
 本版本加入简体中文和 GenTV 桌面入口，并优化了电视遥控器操作。原项目的制片及导演为 Erwin Mayer，首席程序为 Claude Opus（Anthropic）。[Boom Buds 原项目](https://github.com/boom-buds/boom-buds)
 
-Boom Buds 是同人项目，与 Hudson Soft、Konami 或 Interplay 无隶属或授权关系。《Atomic Bomberman》及其图片、音效、音乐归各自权利人所有。项目面向拥有原版游戏、希望在现代设备上继续游玩的玩家。菜单英文字体 Lilita One 由 Juan Montoreano 设计，采用 [SIL 开放字体许可证](src/menu/fonts/LICENSE.txt)。
+Boom Buds 是同人项目，与 Hudson Soft、Konami 或 Interplay 无隶属关系。《Atomic Bomberman》及从原版提取的图像、音频、音乐和关卡数据归各自权利人所有。仓库历史和 v0.0.1 APK 均包含这些素材。上游仓库未标明适用于项目源码的开源许可证，公开分发前需核实上游源码与游戏素材各自的许可。
+
+菜单英文字体 Lilita One 由 Juan Montoreano 设计，采用 [SIL 开放字体许可证](src/menu/fonts/LICENSE.txt)。
