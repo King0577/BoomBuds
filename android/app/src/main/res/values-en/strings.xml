@@ -1,0 +1,7 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="gentv_local">Local Game</string>
+    <string name="gentv_local_description">Play on one screen with friends or bots</string>
+    <string name="gentv_network">Network Game</string>
+    <string name="gentv_network_description">Create a room or join with a code</string>
+</resources>

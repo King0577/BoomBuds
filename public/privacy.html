@@ -1,0 +1,55 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'none'; style-src 'unsafe-inline'; base-uri 'none'; form-action 'none'">
+  <title>Boom Buds 隐私政策</title>
+  <style>
+    :root { color-scheme: light dark; font-family: system-ui, sans-serif; line-height: 1.65; }
+    body { max-width: 48rem; margin: 0 auto; padding: 3rem 1.5rem 5rem; }
+    h1, h2 { line-height: 1.2; } h1 { font-size: 2.3rem; } h2 { margin-top: 2rem; font-size: 1.4rem; }
+    a { color: #1675b9; } @media (prefers-color-scheme: dark) { a { color: #76c5ff; } }
+    .date { opacity: .7; }
+  </style>
+</head>
+<body>
+  <main>
+    <h1>Boom Buds<br>隐私政策</h1>
+    <p class="date">生效日期为 2026 年 10 月 30 日。 <a href="./privacy.en.html">English</a></p>
+    <p>本政策适用于 Boom Buds 网页版、Android TV 和 Google TV 版。</p>
+
+    <h2>概要</h2>
+    <p>Boom Buds 无账号、广告、分析、跟踪和内购，开发者未运营接收你数据的服务器。设置保存在你的设备上。联机时，游戏直接与其他玩家的设备通信。网络阻止直连时，游戏使用中继服务器。</p>
+
+    <h2>保存在设备上的信息</h2>
+    <p>游戏在游玩设备上保存你的选项、操作布局、上次游戏的真人和电脑玩家及其颜色与队伍、联机昵称、地图列表和自定义方案。仅在下述联机场景中，相关信息才会离开设备。</p>
+    <p>按键和摇杆动作会在设备上用于控制游戏。电视版无需访问联系人、位置、麦克风、摄像头或文件，也不会扫描蓝牙设备。手柄通过电视系统设置配对。</p>
+
+    <h2>联机游戏</h2>
+    <p>本地同屏游戏不会向互联网发送数据。打开「联机游戏」或加入房间后，游戏会进行以下通信。</p>
+    <ul>
+      <li><b>发现房间。</b> 设备通过免费的公共 MQTT 消息中继交换简短的握手消息，服务由 EMQX、HiveMQ 和 Eclipse Mosquitto 项目运营。握手用从房间码生成的密钥加密，中继无法读取。为显示同一网络中的房间，房主会在按网络公网地址生成的频道上发布联机昵称、房间码、玩家数和地图。</li>
+      <li><b>连接地址。</b> 设备借助 Cloudflare 和 Google 的公共 STUN 服务器查询公网地址，并获知对方的 IP 地址以建立直连，原理类似视频通话。</li>
+      <li><b>中继。</b> 如果发布者配置了 TURN 服务，游戏会请求中继地址和凭据并检查是否可用。请求会携带 IP 地址等连接信息。网络阻止直连时，设备可用中继转发加密的 WebRTC 数据。</li>
+      <li><b>对局期间。</b> 昵称、角色外观、聊天内容和操作会经由加密的 WebRTC 传给同一房间的玩家，他们可看到这些信息。开发者不会接收这些信息。</li>
+    </ul>
+    <p>中继和服务器由第三方运营，适用各自的政策。Boom Buds 只向它们发送上述信息，并且不保留这些数据。</p>
+
+    <h2>保留和删除</h2>
+    <p>设置会保留到你将其删除。网页版可以在浏览器中清除网站数据。电视版可以通过「设置 → 应用 → Boom Buds → 清除数据」移除，也可以卸载应用。Google Play 版和侧载版分别存储数据。电视版不使用 Android 云备份。</p>
+
+    <h2>儿童</h2>
+    <p>Boom Buds 的目标用户不包括 13 岁以下儿童，也不收集他们的信息。联机游戏会把玩家输入的昵称和聊天消息显示给同一房间中的其他玩家。</p>
+
+    <h2>平台服务</h2>
+    <p>浏览器、Android、Google TV、Google Play 和用于托管网站的 GitHub Pages 独立于游戏运行，可能按照各自的政策处理信息，例如在你下载应用或打开网站时。</p>
+
+    <h2>政策变更</h2>
+    <p>如果游戏的数据处理方式有变，本政策会随之更新并注明新的生效日期。</p>
+
+    <h2>联系</h2>
+    <p>隐私问题可通过发布此版本的 GitHub 仓库联系维护者。请勿在公开议题中发布个人信息。</p>
+  </main>
+</body>
+</html>

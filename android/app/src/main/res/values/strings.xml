@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Boom Buds</string>
+    <string name="gentv_local">本地游戏</string>
+    <string name="gentv_local_description">同屏游玩，可加入电脑玩家</string>
+    <string name="gentv_network">联机游戏</string>
+    <string name="gentv_network_description">创建房间或输入房间码加入</string>
+</resources>
